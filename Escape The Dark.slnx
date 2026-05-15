@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Escape The Dark/Escape The Dark.vcxproj" Id="f9028a1c-b28a-4ef1-9818-e679f1fcfb43" />
+</Solution>
